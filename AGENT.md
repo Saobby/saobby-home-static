@@ -22,9 +22,10 @@
     └── .env.production / .env.development                 环境变量
 ```
 
-页面清单（`v2/src/pages/`，22 个）：`home`、`login`、`register`、`posts`、`post`、`create_post`、`notifications`、
+页面清单（`v2/src/pages/`，23 个）：`home`、`login`、`register`、`posts`、`post`、`create_post`、`notifications`、
 `user_config`、`set_avatar`、`bind_email`、`create_vote`、`webcounter`、`create_webcounter`、`my_webcounters`、
-`webcounter_dashboard`、`upload_file`、`bvdlp`、`music`、`share_music`、`about_music`、`embed_music`、`connector`。
+`webcounter_dashboard`、`upload_file`、`bvdlp`、`music`、`share_music`、`about_music`、`embed_music`、`connector`、
+`five_in_a_row`。
 根目录还有 `admin`、`bind_aerfaying`、`ccw`、`midishow`、`midi2scratch`、`midi_player` 六个旧页面没迁移
 （`music` 那 5 个页面在旧仓库里没有对应版本；**midi 那三个页面暂缓迁移，先别动它们**，原因见 8.9）。
 

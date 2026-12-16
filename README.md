@@ -81,6 +81,7 @@ npm run dev
 | `upload_file`、`bvdlp` | 图床 / 文件上传、B 站视频直链解析 |
 | `music`、`share_music`、`about_music`、`embed_music` | 「一起听歌」：列表与播放器、分享、说明、嵌入播放器 |
 | `connector` | 多设备图文互传 |
+| `five_in_a_row` | 五子棋人机对战（AI 由 C 编译成 WebAssembly，跑在 Web Worker 里） |
 
 URL 就是目录名加斜杠（`/create_vote/`）。未迁移的旧页面：`admin`、`bind_aerfaying`、`ccw`、`midishow`、
 `midi2scratch`、`midi_player`，其中 **MIDI 那三个暂缓迁移、先别动**（试过一版，因为 `html-midi-player`
